@@ -1,0 +1,16 @@
+<!doctype html><html lang="hi"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover,user-scalable=no"><meta name="theme-color" content="#1a0b4a"><title>WSK MUSIC</title><link rel="stylesheet" href="/static/style.css"></head><body>
+<div id="app"><div id="view"></div>
+<div id="mini" hidden><img id="mi"><div class="mt"><b id="mt"></b><small id="ma"></small></div><button class="ib" id="mp">▶</button><button class="ib" id="mn">⏭</button></div>
+<nav id="nav"><button data-v="home" class="on">🏠</button><button data-v="search">🔍</button><button data-v="lib">♡</button><button data-v="menu">☰</button></nav>
+<section id="np" hidden>
+<header><button class="ib" id="npc">⌄</button><b>Now Playing</b><button class="ib" id="lyb">♪</button></header>
+<div class="disc"><div class="ring"><img id="ni"></div></div>
+<div id="ytbox" hidden><div id="ytp"></div></div>
+<div class="ti"><div class="mt"><b id="nt"></b><small id="na"></small></div><button class="ib hrt" id="nl">♡</button></div>
+<div id="ly" hidden></div>
+<input type="range" id="sk" min="0" max="100" value="0" step="0.1"><div class="tm"><span id="tc">0:00</span><span id="td">0:00</span></div>
+<div class="ctr"><button class="ib" id="sh">🔀</button><button class="ib" id="pv">⏮</button><button class="big" id="pp">▶</button><button class="ib" id="nx">⏭</button><button class="ib" id="rp">🔁</button></div>
+<div class="ctr2"><button class="ib" id="b10">⟲ 10</button><input type="range" id="vo" min="0" max="1" step="0.05" value="1"><button class="ib" id="f10">10 ⟳</button></div></section>
+<div id="yt" hidden><button class="ib" data-ytx>⌄ Close</button><iframe id="ytf" allow="autoplay; encrypted-media; picture-in-picture" allowfullscreen></iframe><small>Agar "video unavailable" aaye to us video me owner ne embed band kiya hai.</small></div>
+<div id="sheet" hidden><div class="box" id="sbox"></div></div><div id="toast"></div></div>
+<audio id="au" preload="auto"></audio><script src="/static/app.js"></script></body></html>
